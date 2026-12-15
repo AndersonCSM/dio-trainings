@@ -1,117 +1,42 @@
-# DIO-Trainings
+# DIO Trainings
 
-Repository for Digital Innovation One (DIO) training materials
+## Abstract
 
-## About
+This repository gathers personal study notes, hands-on coding exercises, and bootcamp projects developed during **Digital Innovation One** trainings and certifications. It covers programming logic, GitHub, Linux, Docker, Java, Python, SQL, C and C++, cloud fundamentals with AWS, IoT, and introductory AI, keeping compiled binaries, `.class` files, and IDE metadata out of version control. The repository is released under the **MIT License**.
 
-**English:** Curated notes, exercises, and personal projects developed while completing DIO trainings. Everything here reflects hands-on practice and personal study rather than copied course content.
+Repositório de notas de estudo, exercícios práticos e projetos autorais desenvolvidos durante formações e bootcamps na plataforma **Digital Innovation One**.
 
-**Português:** Materiais autorais de estudo e prática realizados durante formações e desafios da DIO, organizados para fins educacionais e de portfólio.
+## Formações em `formacoes/`
 
----
+A Tabela 1 indexa as pastas de formações atualmente presentes no repositório.
 
-## Target: Formações (Em Andamento & Concluídas)
+**Tabela 1** — Formações e anotações disponíveis em `formacoes/`
 
-**Concluídas**
-* [Lógica de Programação](formacoes/logica-de-programacao/)
-* [GitHub Certification](formacoes/github-certification/)
-* [Python Fundamentals](formacoes/python-fundamentals/)
-* [Linux Fundamentals](formacoes/linux-fundamentals/)
-* [C/C++ Developer](formacoes/c-cpp-developer/)
-* [Docker Fundamentals](formacoes/docker-fundamentals/)
-* [Fundamentos de IA](formacoes/fundamentos-de-ia/)
-* [Scrum Master](formacoes/scrum-master/)
+| Formação | Diretório | Foco Principal |
+| :--- | :--- | :--- |
+| Lógica de Programação | [`formacoes/logica_de_programacao/`](formacoes/logica_de_programacao/) | Fundamentos de algoritmos e lógica |
+| GitHub Certification | [`formacoes/github_certification/`](formacoes/github_certification/) | Versionamento, fluxos Git e colaboração |
+| Linux Fundamentals | [`formacoes/linux_fundamentals/`](formacoes/linux_fundamentals/) | Administração e linha de comando Linux |
+| Docker Fundamentals | [`formacoes/docker_fundamentals/`](formacoes/docker_fundamentals/) | Containers e imagens Docker |
+| C/C++ Developer | [`formacoes/c_cpp_developer/`](formacoes/c_cpp_developer/) | Desenvolvimento em C e C++ |
+| Java Fundamentals | [`formacoes/java_fundamentals/`](formacoes/java_fundamentals/) | Fundamentos da linguagem Java e anotações |
+| SQL Specialist | [`formacoes/sql_specialist/`](formacoes/sql_specialist/) | Modelagem relacional e consultas SQL |
+| AWS CLF-02 | [`formacoes/aws_clf_02/`](formacoes/aws_clf_02/) | Fundamentos de nuvem AWS |
+| Fundamentos de IA | [`formacoes/fundamentos_de_ia/`](formacoes/fundamentos_de_ia/) | Conceitos iniciais de inteligência artificial |
+| IoT | [`formacoes/iot/`](formacoes/iot/) | Internet das Coisas e dispositivos conectados |
+| Scrum Master | [`formacoes/scrum_master/`](formacoes/scrum_master/) | Metodologias ágeis e papéis no Scrum |
 
-**Em Progresso**
-* [SQL Specialist](formacoes/sql-specialist/) — 33d (Prioridade Máxima)
-* [Kubernetes Fundamentals](formacoes/kubernetes-fundamentals/) — 8d
-* [Java Fundamentals](formacoes/java-fundamentals/) — 11d
-* [Java Developer](formacoes/java-developer/) — 43d
+*Fonte: Elaborado pelo autor.*
 
----
+## Bootcamps e Desafios em `bootcamps/`
 
-## Target: Cursos & Bootcamps (Foco: Data Eng, Cloud & Backend)
+- [`bootcamps/DIO-AspectJ/`](bootcamps/DIO-AspectJ/): programação orientada a aspectos em Java;
+- [`bootcamps/DIO-Bootcamp-backend-Java/`](bootcamps/DIO-Bootcamp-backend-Java/): desafios e projetos de backend em Java;
+- [`bootcamps/DIO_collections-java-api-2023-master/`](bootcamps/DIO_collections-java-api-2023-master/): práticas com a API de coleções Java;
+- [`bootcamps/DIO-SQL-exercise/`](bootcamps/DIO-SQL-exercise/): exercícios práticos em SQL;
+- [`bootcamps/DIO-project-predicao-insight/`](bootcamps/DIO-project-predicao-insight/): projeto analítico em Python;
+- [`bootcamps/DIO_projects/`](bootcamps/DIO_projects/): projetos complementares de bootcamps.
 
-### Cloud & Infraestrutura
-* [AWS CLF-02 Practitioner] / [AWS Cloud Practitioner](formacoes/aws-cloud-practitioner/)
-* Santander - Preparatório Certificação AWS - 1
-* Bootcamp Cloud AWS
-* Linux do Zero - 1
-* Linux Experience
+## Licença
 
-### Engenharia e Arquitetura de Dados
-* Database Experience
-* Neo4j - Análise de dados com Grafos
-* NTT DATA - Engenharia de Dados com Python
-* Banco Carrefour - Data Engineer
-* Cognizant - Cloud Data Engineer 2
-* [IoT](formacoes/iot/)
-
-### Backend Development (Python & Java)
-* [Python Backend](formacoes/python-backend/)
-* Luizalabs - Backend com Python
-* Santander - Backend com Python
-* Suzano - Python Developer
-* CI&T Backend com Java & AWS
-* [Programação Reativa com Spring WebFlux](formacoes/programacao-reativa-spring-webflux/)
-* Codecamp 2nd Edition
-
-### Business Intelligence (Core)
-* [Power BI](formacoes/power-bi/)
-* Suzano - Análise de Dados com Power Bi
-
----
-
-## Stand-by (Despriorizados)
-*Cursos com foco excessivo em IA/Machine Learning, Ciência de Dados pura ou bootcamps de Java redundantes.*
-
-<details>
-<summary>Clique para expandir os cursos em Stand-by</summary>
-
-### Machine Learning & Ciência de Dados (Fugindo do foco)
-* [Machine Learning Specialist](formacoes/machine-learning-specialist/)
-* Bradesco - GenAI & Dados
-* Santander - Ciência de Dados com Python
-* Unimed-BH - Ciência de dados
-* IFood - Ciência de dados com Python
-* Vivo - Python AI backend Developer
-* Santander Bootcamp 2023 - Ciência de dados
-* BairesDev - Machine Learning Traning
-* BairesDev - Machine Learning Practitioner
-* NTT DATA - Java e IA
-* Tonnie - Java and AI in Europe
-* Tonne - Java IA Powered
-* GFT - Desenvolvimento Java com IA
-
-### BI & Analytics (Redundantes)
-* Klabin - Análise de dados com Excel e Power Bi
-* Sysvision - Data Analytics com Power Bi
-* Randstad - Análise de dados
-* Squadio - Python Data Analytics
-
-### Backend & Java (Redundantes)
-* Riachuelo - Primeiros passos com Java
-* GFT - Start Java (e versões 1 a 5)
-* Accenture - Java & Cloud
-* Orangetech+Backend
-* IFood - Java Beginners
-* Quebec - Java Digital
-* Santander - Backend com Java (todas as versões)
-* Avanade - Decola Tech
-* Bradesco - Java Cloud Native
-* Banco PAN - Java Developer
-* Spring Framework Experience
-* Cognizant - Java Developer / Arquitetura com Spring e Cloud
-* Amdocs - Java Developer
-* Spread - Java Developer
-* NTT DATA - Java
-* TQI - Java Developer
-* Everis - Java
-* Code Anywhere - Java
-* Inter - Java Developer
-* Banco Carrefour - Back-end Developer
-* Deal - Spring Boot e Angular (17+)
-* Claro - Java com Spring Boot
-* GFT - Desenvolvimento Java com Cloud AWS / Java & AWS Developer
-
-</details>
+Este projeto está licenciado sob a **Licença MIT**, conforme descrito em [LICENSE](LICENSE).

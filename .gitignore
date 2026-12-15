@@ -6,6 +6,9 @@ db.properties
 *.pem
 
 # Compilação Java
+*.class
+*.jar
+*.war
 target/
 build/
 out/
@@ -75,3 +78,5 @@ npm-debug.log
 yarn-error.log
 
 .agent/
+.agents/
+.antigravity/
