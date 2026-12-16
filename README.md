@@ -1,42 +1,32 @@
 # DIO Trainings
 
-## Abstract
+Personal study notes, hands-on coding exercises, and bootcamp projects completed through **Digital Innovation One** trainings and certifications. Compiled binaries, `.class` files, and IDE metadata are excluded via `.gitignore`.
 
-This repository gathers personal study notes, hands-on coding exercises, and bootcamp projects developed during **Digital Innovation One** trainings and certifications. It covers programming logic, GitHub, Linux, Docker, Java, Python, SQL, C and C++, cloud fundamentals with AWS, IoT, and introductory AI, keeping compiled binaries, `.class` files, and IDE metadata out of version control. The repository is released under the **MIT License**.
+## Training Tracks in `courses/`
 
-Repositório de notas de estudo, exercícios práticos e projetos autorais desenvolvidos durante formações e bootcamps na plataforma **Digital Innovation One**.
-
-## Formações em `formacoes/`
-
-A Tabela 1 indexa as pastas de formações atualmente presentes no repositório.
-
-**Tabela 1** — Formações e anotações disponíveis em `formacoes/`
-
-| Formação | Diretório | Foco Principal |
+| Track | Directory | Primary Focus |
 | :--- | :--- | :--- |
-| Lógica de Programação | [`formacoes/logica_de_programacao/`](formacoes/logica_de_programacao/) | Fundamentos de algoritmos e lógica |
-| GitHub Certification | [`formacoes/github_certification/`](formacoes/github_certification/) | Versionamento, fluxos Git e colaboração |
-| Linux Fundamentals | [`formacoes/linux_fundamentals/`](formacoes/linux_fundamentals/) | Administração e linha de comando Linux |
-| Docker Fundamentals | [`formacoes/docker_fundamentals/`](formacoes/docker_fundamentals/) | Containers e imagens Docker |
-| C/C++ Developer | [`formacoes/c_cpp_developer/`](formacoes/c_cpp_developer/) | Desenvolvimento em C e C++ |
-| Java Fundamentals | [`formacoes/java_fundamentals/`](formacoes/java_fundamentals/) | Fundamentos da linguagem Java e anotações |
-| SQL Specialist | [`formacoes/sql_specialist/`](formacoes/sql_specialist/) | Modelagem relacional e consultas SQL |
-| AWS CLF-02 | [`formacoes/aws_clf_02/`](formacoes/aws_clf_02/) | Fundamentos de nuvem AWS |
-| Fundamentos de IA | [`formacoes/fundamentos_de_ia/`](formacoes/fundamentos_de_ia/) | Conceitos iniciais de inteligência artificial |
-| IoT | [`formacoes/iot/`](formacoes/iot/) | Internet das Coisas e dispositivos conectados |
-| Scrum Master | [`formacoes/scrum_master/`](formacoes/scrum_master/) | Metodologias ágeis e papéis no Scrum |
+| Programming Logic | [`courses/programming-logic/`](courses/programming-logic/) | Algorithmic thinking and logic fundamentals |
+| GitHub Certification | [`courses/github-certification/`](courses/github-certification/) | Version control, Git workflows, and collaboration |
+| Linux Fundamentals | [`courses/linux-fundamentals/`](courses/linux-fundamentals/) | Linux command-line and system administration |
+| Docker Fundamentals | [`courses/docker-fundamentals/`](courses/docker-fundamentals/) | Containers, images, and Compose workflows |
+| C and C++ Developer | [`courses/c-cpp-developer/`](courses/c-cpp-developer/) | Systems development in C and C++ |
+| Java Fundamentals | [`courses/java-fundamentals/`](courses/java-fundamentals/) | Core Java language concepts and notes |
+| SQL Specialist | [`courses/sql-specialist/`](courses/sql-specialist/) | Relational modeling and SQL queries |
+| AWS CLF-02 | [`courses/aws-clf-02/`](courses/aws-clf-02/) | AWS cloud practitioner fundamentals |
+| AI Fundamentals | [`courses/ai-fundamentals/`](courses/ai-fundamentals/) | Introductory artificial intelligence concepts |
+| IoT | [`courses/iot/`](courses/iot/) | Internet of Things and connected devices |
+| Scrum Master | [`courses/scrum-master/`](courses/scrum-master/) | Agile methodologies and Scrum practices |
 
-*Fonte: Elaborado pelo autor.*
+## Bootcamps and Challenges in `bootcamps/`
 
-## Bootcamps e Desafios em `bootcamps/`
+- [`bootcamps/aspectj/`](bootcamps/aspectj/): aspect-oriented programming in Java;
+- [`bootcamps/backend-java/`](bootcamps/backend-java/): backend Java challenges and projects;
+- [`bootcamps/java-collections-api/`](bootcamps/java-collections-api/): Java Collections API exercises;
+- [`bootcamps/sql-exercises/`](bootcamps/sql-exercises/): hands-on SQL query exercises;
+- [`bootcamps/prediction-insight/`](bootcamps/prediction-insight/): analytical modeling project in Python;
+- [`bootcamps/general-projects/`](bootcamps/general-projects/): complementary bootcamp deliverables.
 
-- [`bootcamps/DIO-AspectJ/`](bootcamps/DIO-AspectJ/): programação orientada a aspectos em Java;
-- [`bootcamps/DIO-Bootcamp-backend-Java/`](bootcamps/DIO-Bootcamp-backend-Java/): desafios e projetos de backend em Java;
-- [`bootcamps/DIO_collections-java-api-2023-master/`](bootcamps/DIO_collections-java-api-2023-master/): práticas com a API de coleções Java;
-- [`bootcamps/DIO-SQL-exercise/`](bootcamps/DIO-SQL-exercise/): exercícios práticos em SQL;
-- [`bootcamps/DIO-project-predicao-insight/`](bootcamps/DIO-project-predicao-insight/): projeto analítico em Python;
-- [`bootcamps/DIO_projects/`](bootcamps/DIO_projects/): projetos complementares de bootcamps.
+## License
 
-## Licença
-
-Este projeto está licenciado sob a **Licença MIT**, conforme descrito em [LICENSE](LICENSE).
+This repository is licensed under the **MIT License**, available in [`LICENSE`](LICENSE).
